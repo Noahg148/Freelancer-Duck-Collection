@@ -3,7 +3,7 @@
 	"name": "Freelancer Duck Collection",
 	"description": "Spawns ducks on the supplier desk.",
 	"authors": ["Noahg148"],
-	"version": "3.2.0",
+	"version": "3.2.1",
 	"frameworkVersion": "3.0.1",
 	"url": "https://nexusmods.com/hitman3/mods/1190",
 	"conditions": { "supportedGames": ["h3"] },
