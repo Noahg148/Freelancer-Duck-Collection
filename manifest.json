@@ -2,241 +2,343 @@
 	"id": "Noahg148.FreelancerDuckCollection",
 	"name": "Freelancer Duck Collection",
 	"description": "Spawns ducks on the supplier desk.",
-	"authors": ["Noahg148"],
-	"version": "3.2.1",
+	"authors": [
+		"Noahg148"
+	],
+	"version": "3.2.2",
 	"frameworkVersion": "3.0.1",
 	"url": "https://nexusmods.com/hitman3/mods/1190",
-	"conditions": { "supportedGames": ["h3"] },
+	"conditions": {
+		"supportedGames": [
+			"h3"
+		]
+	},
 	"options": [
 		{
-			"id": "change-this-to-something-else-bef6cdda6385bc75",
+			"id": "1-filur-duck",
 			"type": "boolean",
 			"name": "Spawn The In-flu-ential Duck",
 			"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 			"defaultValue": true,
 			"image": "0_images/00C650FAEECA8A5C.png",
-			"data": { "contentFolders": ["1_filur_duck"] }
+			"data": {
+				"contentFolders": [
+					"1_filur_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-aba951a5ab5810f7",
+			"id": "2-casino-duck",
 			"type": "boolean",
 			"name": "Spawn The Poker Face Duck",
 			"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 			"defaultValue": true,
 			"image": "0_images/00E568CAF2975223.png",
-			"data": { "contentFolders": ["2_casino_duck"] }
+			"data": {
+				"contentFolders": [
+					"2_casino_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-e02591fe3b6af843",
+			"id": "3-tracksuit-duck",
 			"type": "boolean",
 			"name": "Spawn The Tracksuit Duck",
 			"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 			"defaultValue": true,
 			"image": "0_images/008DB231AEFD27BC.png",
-			"data": { "contentFolders": ["3_tracksuit_duck"] }
+			"data": {
+				"contentFolders": [
+					"3_tracksuit_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-3e0fdd560904b2e8",
+			"id": "4-trophy-duck",
 			"type": "boolean",
 			"name": "Spawn The Trophy Duck",
 			"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 			"defaultValue": true,
 			"image": "0_images/00991F114ED03B96.png",
-			"data": { "contentFolders": ["4_trophy_duck"] }
+			"data": {
+				"contentFolders": [
+					"4_trophy_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-c8ac42b57dc47a15",
+			"id": "5-chainsaw-duck",
 			"type": "boolean",
 			"name": "Spawn The Chainsaw Duck",
 			"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 			"defaultValue": true,
 			"image": "0_images/00E59BDA0E0D7C2F.png",
-			"data": { "contentFolders": ["5_chainsaw_duck"] }
+			"data": {
+				"contentFolders": [
+					"5_chainsaw_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-bb5b8d25d8118ebe",
+			"id": "6-proximity-duck",
 			"type": "boolean",
 			"name": "Spawn The Proximity Explosive Duck",
 			"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 			"defaultValue": true,
 			"image": "0_images/000DA87003F63663.png",
-			"data": { "contentFolders": ["6_proximity_duck"] }
+			"data": {
+				"contentFolders": [
+					"6_proximity_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-9ca032fba6ae1487",
+			"id": "8-sunset-duck",
 			"type": "boolean",
 			"name": "Spawn The Sunset Rubber Duck",
 			"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 			"defaultValue": true,
 			"image": "0_images/0023AE46CAE67446.png",
-			"data": { "contentFolders": ["8_sunset_duck"] }
+			"data": {
+				"contentFolders": [
+					"8_sunset_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-1f5cfa865a3e673b",
+			"id": "9-creator-duck",
 			"type": "boolean",
 			"name": "Spawn The Creator Duck",
 			"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 			"defaultValue": true,
 			"image": "0_images/006EBABE0FA7010E.png",
-			"data": { "contentFolders": ["9_creator_duck"] }
+			"data": {
+				"contentFolders": [
+					"9_creator_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-b2d20c44826cf075",
+			"id": "10-showcase-duck",
 			"type": "boolean",
 			"name": "Spawn The IOI Showcase Duck",
 			"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 			"defaultValue": true,
 			"image": "0_images/00D69CFFE26A0073.png",
-			"data": { "contentFolders": ["10_showcase_duck"] }
+			"data": {
+				"contentFolders": [
+					"10_showcase_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-f7bab1a387c21ae",
+			"id": "11-dino-duck",
 			"type": "boolean",
 			"name": "Spawn The Dino Duck",
 			"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 			"defaultValue": true,
 			"image": "0_images/00C568279DCD0812.png",
-			"data": { "contentFolders": ["11_dino_duck"] }
+			"data": {
+				"contentFolders": [
+					"11_dino_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-aaa88e939f0c8065",
+			"id": "12-dragon-duck",
 			"type": "boolean",
 			"name": "Spawn The Dragon Duck",
 			"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 			"defaultValue": true,
 			"image": "0_images/000446D725147D19.png",
-			"data": { "contentFolders": ["12_dragon_duck"] }
+			"data": {
+				"contentFolders": [
+					"12_dragon_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-4de72a8c66b0fcbe",
+			"id": "13-neon-duck",
 			"type": "boolean",
 			"name": "Spawn The Neon Duck",
 			"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 			"defaultValue": true,
 			"image": "0_images/006C1FCBC94D9E68.png",
-			"data": { "contentFolders": ["13_neon_duck"] }
+			"data": {
+				"contentFolders": [
+					"13_neon_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-14e86c9c04da073c",
+			"id": "14-purple-duck",
 			"type": "boolean",
 			"name": "Spawn The Purple Streak Explosive Duck",
 			"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 			"defaultValue": true,
 			"image": "0_images/008018587E014C1B.png",
-			"data": { "contentFolders": ["14_purple_duck"] }
+			"data": {
+				"contentFolders": [
+					"14_purple_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-8b2716373a287256",
+			"id": "15-pomada-duck",
 			"type": "boolean",
 			"name": "Spawn The Muay Thai Duck",
 			"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 			"defaultValue": true,
 			"image": "0_images/004829BF0C279AB3.png",
-			"data": { "contentFolders": ["15_pomada_duck"] }
+			"data": {
+				"contentFolders": [
+					"15_pomada_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-7c61d32e88920a30",
+			"id": "16-banger-duck",
 			"type": "boolean",
 			"name": "Spawn The Banger Duck",
 			"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 			"defaultValue": true,
 			"image": "0_images/00D8D77ABFB4BCCD.png",
-			"data": { "contentFolders": ["16_banger_duck"] }
+			"data": {
+				"contentFolders": [
+					"16_banger_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-b04c2e2f5145528b",
+			"id": "17-vuvuzela-duck",
 			"type": "boolean",
 			"name": "Spawn The Vuvuzela Duck",
 			"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 			"defaultValue": true,
 			"image": "0_images/00AF50C317E33ACF.png",
-			"data": { "contentFolders": ["17_vuvuzela_duck"] }
+			"data": {
+				"contentFolders": [
+					"17_vuvuzela_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-ab992463eb32a01e",
+			"id": "18-bowtie-duck",
 			"type": "boolean",
 			"name": "Spawn The Bowtie Duck",
 			"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 			"defaultValue": true,
 			"image": "0_images/007DFCB6D625DCDC.png",
-			"data": { "contentFolders": ["18_bowtie_duck"] }
+			"data": {
+				"contentFolders": [
+					"18_bowtie_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-427a8d79848ec116",
+			"id": "19-geforce-duck",
 			"type": "boolean",
 			"name": "Spawn The High Performance Duck",
 			"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 			"defaultValue": true,
 			"image": "0_images/007A648FD9BC68DA.png",
-			"data": { "contentFolders": ["19_geforce_duck"] }
+			"data": {
+				"contentFolders": [
+					"19_geforce_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-b2c09575a626e03a",
+			"id": "20-sambuca-duck",
 			"type": "boolean",
 			"name": "Spawn The See-No-Evil Duck",
 			"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 			"defaultValue": true,
 			"image": "0_images/00F4BCF1C3336C29.png",
-			"data": { "contentFolders": ["20_sambuca_duck"] }
+			"data": {
+				"contentFolders": [
+					"20_sambuca_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-42a132ce950e4396",
+			"id": "21-greentini-duck",
 			"type": "boolean",
 			"name": "Spawn The Dank Duck",
 			"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 			"defaultValue": true,
 			"image": "0_images/00B2B1E0F44D166D.png",
-			"data": { "contentFolders": ["21_greentini_duck"] }
+			"data": {
+				"contentFolders": [
+					"21_greentini_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-6397210e89db11e6",
+			"id": "22-grog-duck",
 			"type": "boolean",
 			"name": "Spawn The Rock Royalty Duck",
 			"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 			"defaultValue": true,
 			"image": "0_images/005E382E3D01C908.png",
-			"data": { "contentFolders": ["22_grog_duck"] }
+			"data": {
+				"contentFolders": [
+					"22_grog_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-58126510f5f02d99",
+			"id": "24-mki-duck",
 			"type": "boolean",
 			"name": "Spawn The Remote Explosive Duck",
 			"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 			"defaultValue": true,
 			"image": "0_images/007D236E26246793.png",
-			"data": { "contentFolders": ["24_mki_duck"] }
+			"data": {
+				"contentFolders": [
+					"24_mki_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-6cf16ca2a61cd07c",
+			"id": "7-mkii-duck",
 			"type": "boolean",
 			"name": "Spawn The Remote Explosive Rubber Duck Mk II",
 			"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 			"defaultValue": true,
 			"image": "0_images/00A303D60A8F70FF.png",
-			"data": { "contentFolders": ["7_mkii_duck"] }
+			"data": {
+				"contentFolders": [
+					"7_mkii_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-db5d80dcdbe4560f",
+			"id": "23-shamrock-duck",
 			"type": "boolean",
 			"name": "Spawn The Hijacker Duck",
 			"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 			"defaultValue": true,
 			"image": "0_images/008C123AD5C37F2C.png",
-			"data": { "contentFolders": ["23_shamrock_duck"] }
+			"data": {
+				"contentFolders": [
+					"23_shamrock_duck"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-edfa5f7340c62e85",
+			"id": "1-filur-duck-settings",
 			"type": "optionGroup",
 			"name": "The In-flu-ential Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-b8f1121102072b02",
+					"id": "1-filur-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-261df68dc388eef",
+					"defaultValue": "1-filur-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-4f0a2df32b9e3c64",
+							"id": "1-filur-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -247,7 +349,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-261df68dc388eef",
+							"id": "1-filur-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -258,7 +360,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-73a5f939e4e494bb",
+							"id": "1-filur-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -269,7 +371,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-646ae7654becbb6f",
+							"id": "1-filur-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -280,7 +382,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9705964238ccc45b",
+							"id": "1-filur-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -291,7 +393,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6a31198dca32f1fc",
+							"id": "1-filur-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -302,7 +404,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8276412b16a87b9f",
+							"id": "1-filur-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
@@ -315,54 +417,64 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-fd81d91400941882",
+					"id": "1-filur-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-755bfdce79cea1ac",
+					"defaultValue": "1-filur-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-755bfdce79cea1ac",
+							"id": "1-filur-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
 							"data": {
-								"contentFolders": ["1_filur_duck_rarity/0"]
+								"contentFolders": [
+									"1_filur_duck_rarity/0"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-238ce9600c00d970",
+							"id": "1-filur-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
 							"data": {
-								"contentFolders": ["1_filur_duck_rarity/1"]
+								"contentFolders": [
+									"1_filur_duck_rarity/1"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d7628f3ec422d7fd",
+							"id": "1-filur-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
 							"data": {
-								"contentFolders": ["1_filur_duck_rarity/2"]
+								"contentFolders": [
+									"1_filur_duck_rarity/2"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-be83fded238f741f",
+							"id": "1-filur-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
 							"data": {
-								"contentFolders": ["1_filur_duck_rarity/3"]
+								"contentFolders": [
+									"1_filur_duck_rarity/3"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b0babce243eca435",
+							"id": "1-filur-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck dressed in an evening gown. When this proximity-activated device detects motion nearby, it emits a cloud of emetic gas, inflicting immediate nausea and sickness on those caught in it.",
 							"image": "0_images/00C650FAEECA8A5C.png",
 							"data": {
-								"contentFolders": ["1_filur_duck_rarity/4"]
+								"contentFolders": [
+									"1_filur_duck_rarity/4"
+								]
 							}
 						}
 					]
@@ -370,18 +482,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-d2e711da36eddf06",
+			"id": "2-casino-duck-settings",
 			"type": "optionGroup",
 			"name": "The Poker Face Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-82fa51e46c7bca9c",
+					"id": "2-casino-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-2d890ee731020374",
+					"defaultValue": "2-casino-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-5f8de4a7b4ebafd7",
+							"id": "2-casino-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -392,7 +504,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2d890ee731020374",
+							"id": "2-casino-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -403,7 +515,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-70ce68b658a04b4b",
+							"id": "2-casino-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -414,7 +526,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-686e545bd9f9535f",
+							"id": "2-casino-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -425,7 +537,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-76f68cbd2915563b",
+							"id": "2-casino-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -436,7 +548,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-945153b7ae63573e",
+							"id": "2-casino-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -447,7 +559,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7c33ce73ec5d7c00",
+							"id": "2-casino-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -460,13 +572,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-c8d61e1f35370a03",
+					"id": "2-casino-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-7001ed2659a31f2d",
+					"defaultValue": "2-casino-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-7001ed2659a31f2d",
+							"id": "2-casino-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -477,7 +589,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-64126a6d5747fa06",
+							"id": "2-casino-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -488,7 +600,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9cae77b100ae8ed6",
+							"id": "2-casino-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -499,7 +611,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d95bde250944dc9a",
+							"id": "2-casino-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -510,7 +622,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-643fd3708324c49",
+							"id": "2-casino-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck with a legendary poker face. Remote activated, when triggered, it plays sounds of a casino payout, attracting those nearby.",
 							"image": "0_images/00E568CAF2975223.png",
@@ -525,18 +637,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-a239660a49a475be",
+			"id": "3-tracksuit-duck-settings",
 			"type": "optionGroup",
 			"name": "The Tracksuit Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-c5eb21de4b169d2f",
+					"id": "3-tracksuit-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-8606f5bd41f19262",
+					"defaultValue": "3-tracksuit-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-b36ce8d6c2084c49",
+							"id": "3-tracksuit-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -547,7 +659,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8606f5bd41f19262",
+							"id": "3-tracksuit-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -558,7 +670,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c0acac9a73966370",
+							"id": "3-tracksuit-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -569,7 +681,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7c01e01d6fbbb76f",
+							"id": "3-tracksuit-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -580,7 +692,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-27d849e51290be10",
+							"id": "3-tracksuit-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -591,7 +703,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6d26feac63c48c89",
+							"id": "3-tracksuit-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -602,7 +714,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-58d21c1234b886e2",
+							"id": "3-tracksuit-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -615,13 +727,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-773e91d67dc71764",
+					"id": "3-tracksuit-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-eeba2e692ab8dd88",
+					"defaultValue": "3-tracksuit-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-eeba2e692ab8dd88",
+							"id": "3-tracksuit-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -632,7 +744,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-87f86e709ffa0f40",
+							"id": "3-tracksuit-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -643,7 +755,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7a40c86581184b79",
+							"id": "3-tracksuit-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -654,7 +766,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c56751575c58743d",
+							"id": "3-tracksuit-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -665,7 +777,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6c54c62817e0af73",
+							"id": "3-tracksuit-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck that resembles an old friend. When this proximity-activated device detects motion nearby, it detonates a concussive explosive.",
 							"image": "0_images/008DB231AEFD27BC.png",
@@ -680,18 +792,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-c2fdf522ddb9a975",
+			"id": "4-trophy-duck-settings",
 			"type": "optionGroup",
 			"name": "The Trophy Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-4d3d9cca82238945",
+					"id": "4-trophy-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-5b4ad1e3ba97da",
+					"defaultValue": "4-trophy-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-78ef40cf12662255",
+							"id": "4-trophy-duck-capacity-0",
 							"name": "0",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -702,7 +814,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5b4ad1e3ba97da",
+							"id": "4-trophy-duck-capacity-1",
 							"name": "1",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -713,7 +825,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-42e2502613dd1e5b",
+							"id": "4-trophy-duck-capacity-2",
 							"name": "2",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -724,7 +836,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-814f5e52f602a2d4",
+							"id": "4-trophy-duck-capacity-3",
 							"name": "3",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -735,7 +847,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-e3a291a0cf0bb4b0",
+							"id": "4-trophy-duck-capacity-4",
 							"name": "4",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -746,7 +858,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5050a69f0603419e",
+							"id": "4-trophy-duck-capacity-5",
 							"name": "5",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -757,7 +869,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1d3523cbcaac3ca0",
+							"id": "4-trophy-duck-capacity-6",
 							"name": "6",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -770,13 +882,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-1034af43ff796b99",
+					"id": "4-trophy-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-6c3678543187f9cf",
+					"defaultValue": "4-trophy-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-6c3678543187f9cf",
+							"id": "4-trophy-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -787,7 +899,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f2616d535761224e",
+							"id": "4-trophy-duck-rarity-1",
 							"name": "Common",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -798,7 +910,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1c3b5a1147f19e61",
+							"id": "4-trophy-duck-rarity-2",
 							"name": "Rare",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -809,7 +921,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9d2bc399b3cbdfaa",
+							"id": "4-trophy-duck-rarity-3",
 							"name": "Epic",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -820,7 +932,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b5108bf9fa227038",
+							"id": "4-trophy-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Make this gilded geometric flash device part of your winning strategy by \"presenting\" it to your enemies. Can they handle the fame? The glory? The flashing lights? Hopefully not.",
 							"image": "0_images/00991F114ED03B96.png",
@@ -835,18 +947,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-cab6d52ee7ffcb77",
+			"id": "5-chainsaw-duck-settings",
 			"type": "optionGroup",
 			"name": "The Chainsaw Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-942e97124d58975a",
+					"id": "5-chainsaw-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-ec4d21a8e91d1211",
+					"defaultValue": "5-chainsaw-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-a07505a8121eb8e0",
+							"id": "5-chainsaw-duck-capacity-0",
 							"name": "0",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -857,7 +969,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ec4d21a8e91d1211",
+							"id": "5-chainsaw-duck-capacity-1",
 							"name": "1",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -868,7 +980,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ec4ae3385430d10b",
+							"id": "5-chainsaw-duck-capacity-2",
 							"name": "2",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -879,7 +991,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-373572fed0d0f22a",
+							"id": "5-chainsaw-duck-capacity-3",
 							"name": "3",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -890,7 +1002,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2e727b9fcfc7ad40",
+							"id": "5-chainsaw-duck-capacity-4",
 							"name": "4",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -901,7 +1013,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d4320bef11f94780",
+							"id": "5-chainsaw-duck-capacity-5",
 							"name": "5",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -912,7 +1024,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-167a655d1b68bfc4",
+							"id": "5-chainsaw-duck-capacity-6",
 							"name": "6",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -925,13 +1037,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-6f4cdeb4a3d91600",
+					"id": "5-chainsaw-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-abe161442a52a061",
+					"defaultValue": "5-chainsaw-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-abe161442a52a061",
+							"id": "5-chainsaw-duck-rarity-0",
 							"name": "No rarity",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -942,7 +1054,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7ddcc335d296ad10",
+							"id": "5-chainsaw-duck-rarity-1",
 							"name": "Common",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -953,7 +1065,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-478dd2d6c4483762",
+							"id": "5-chainsaw-duck-rarity-2",
 							"name": "Rare",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -964,7 +1076,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7036f2706316ebd2",
+							"id": "5-chainsaw-duck-rarity-3",
 							"name": "Epic",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -975,7 +1087,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-de33b067df90cfff",
+							"id": "5-chainsaw-duck-rarity-4",
 							"name": "Legendary",
 							"description": "\"How is this duck holding a chainsaw? It doesn't even have hands!\" That will be the last thought running through your target's head before they're blown to bits.",
 							"image": "0_images/00E59BDA0E0D7C2F.png",
@@ -990,18 +1102,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-349a427949d37146",
+			"id": "6-proximity-duck-settings",
 			"type": "optionGroup",
 			"name": "Proximity Explosive Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-be4e7ecf195117bc",
+					"id": "6-proximity-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-308865a8f0016ac3",
+					"defaultValue": "6-proximity-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-c6f68cc22bf0dd31",
+							"id": "6-proximity-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1012,7 +1124,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-308865a8f0016ac3",
+							"id": "6-proximity-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1023,7 +1135,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-adf9a7a9c3c555f7",
+							"id": "6-proximity-duck-capacity-2",
 							"name": "2",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1034,7 +1146,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-df4de1a9dc9ec767",
+							"id": "6-proximity-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1045,7 +1157,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-172bff7e2f50bc37",
+							"id": "6-proximity-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1056,7 +1168,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5c70ec708a8372a1",
+							"id": "6-proximity-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1067,7 +1179,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b4777ae4bc590ea0",
+							"id": "6-proximity-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1080,13 +1192,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-f26f51dcf7f38ec",
+					"id": "6-proximity-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-cf27069d0679049e",
+					"defaultValue": "6-proximity-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-cf27069d0679049e",
+							"id": "6-proximity-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1097,7 +1209,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-48c068689e668198",
+							"id": "6-proximity-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1108,7 +1220,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f31bf07defaa49d",
+							"id": "6-proximity-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1119,7 +1231,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ca57215dd2d5afb0",
+							"id": "6-proximity-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1130,7 +1242,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-e99b56745a47b7f4",
+							"id": "6-proximity-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/000DA87003F63663.png",
@@ -1145,18 +1257,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-ba1ed5cd9a58303",
+			"id": "8-sunset-duck-settings",
 			"type": "optionGroup",
 			"name": "Sunset Rubber Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-9116ab1e589717ae",
+					"id": "8-sunset-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-b7adb59592505d60",
+					"defaultValue": "8-sunset-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-e4814bf3cc480fa",
+							"id": "8-sunset-duck-capacity-0",
 							"name": "0",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1167,7 +1279,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b7adb59592505d60",
+							"id": "8-sunset-duck-capacity-1",
 							"name": "1",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1178,7 +1290,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c76d029885ff02d0",
+							"id": "8-sunset-duck-capacity-2",
 							"name": "2",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1189,7 +1301,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ae90499dcba69edd",
+							"id": "8-sunset-duck-capacity-3",
 							"name": "3",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1200,7 +1312,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2afd9d9fe1dc94d0",
+							"id": "8-sunset-duck-capacity-4",
 							"name": "4",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1211,7 +1323,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6030bcc3a54ef1dc",
+							"id": "8-sunset-duck-capacity-5",
 							"name": "5",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1222,7 +1334,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a5510385fe7825a7",
+							"id": "8-sunset-duck-capacity-6",
 							"name": "6",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1235,13 +1347,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-a20589b98be18d61",
+					"id": "8-sunset-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-f93a3fc5b71fad39",
+					"defaultValue": "8-sunset-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-f93a3fc5b71fad39",
+							"id": "8-sunset-duck-rarity-0",
 							"name": "No rarity",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1252,7 +1364,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5861302fde308a95",
+							"id": "8-sunset-duck-rarity-1",
 							"name": "Common",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1263,7 +1375,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-13693ad2d0452630",
+							"id": "8-sunset-duck-rarity-2",
 							"name": "Rare",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1274,7 +1386,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-eaa1bbc083b7856c",
+							"id": "8-sunset-duck-rarity-3",
 							"name": "Epic",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1285,7 +1397,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-4d42c702e1048d1e",
+							"id": "8-sunset-duck-rarity-4",
 							"name": "Legendary",
 							"description": "An exclusive rubber duck painted in a gorgeous gradient.",
 							"image": "0_images/0023AE46CAE67446.png",
@@ -1300,18 +1412,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-1ab1ff5916e1d491",
+			"id": "9-creator-duck-settings",
 			"type": "optionGroup",
 			"name": "The Creator Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-5a3c188688fd3f60",
+					"id": "9-creator-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-a2fa738ce734ba3f",
+					"defaultValue": "9-creator-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-940a5db9e735349d",
+							"id": "9-creator-duck-capacity-0",
 							"name": "0",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1322,7 +1434,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a2fa738ce734ba3f",
+							"id": "9-creator-duck-capacity-1",
 							"name": "1",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1333,7 +1445,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bb31eaf75a9fc79e",
+							"id": "9-creator-duck-capacity-2",
 							"name": "2",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1344,7 +1456,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a0d369c0f3fd5a68",
+							"id": "9-creator-duck-capacity-3",
 							"name": "3",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1355,7 +1467,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2aaa6e5c38502729",
+							"id": "9-creator-duck-capacity-4",
 							"name": "4",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1366,7 +1478,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5a46b4cc0a448909",
+							"id": "9-creator-duck-capacity-5",
 							"name": "5",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1377,7 +1489,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-525299a50c6c374f",
+							"id": "9-creator-duck-capacity-6",
 							"name": "6",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1390,13 +1502,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-1e16c742607d7db8",
+					"id": "9-creator-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-13f1c79462500e7a",
+					"defaultValue": "9-creator-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-13f1c79462500e7a",
+							"id": "9-creator-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1407,7 +1519,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bda4204693b3b539",
+							"id": "9-creator-duck-rarity-1",
 							"name": "Common",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1418,7 +1530,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-632a71636b9e25c8",
+							"id": "9-creator-duck-rarity-2",
 							"name": "Rare",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1429,7 +1541,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-71c4a86f70873d87",
+							"id": "9-creator-duck-rarity-3",
 							"name": "Epic",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1440,7 +1552,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-540e6445f433a0",
+							"id": "9-creator-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Being a creator is a kind of superpower. So is a good explosive. This duck will ensure that your target meets their maker. Now that's what we call great content.",
 							"image": "0_images/006EBABE0FA7010E.png",
@@ -1455,18 +1567,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-35639045eb66e541",
+			"id": "10-showcase-duck-settings",
 			"type": "optionGroup",
 			"name": "The IOI Showcase Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-524f1e6400171d77",
+					"id": "10-showcase-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-a743d590b489068a",
+					"defaultValue": "10-showcase-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-b0097ff8e9da3e6a",
+							"id": "10-showcase-duck-capacity-0",
 							"name": "0",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1477,7 +1589,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a743d590b489068a",
+							"id": "10-showcase-duck-capacity-1",
 							"name": "1",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1488,7 +1600,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ef075a9a274d7f86",
+							"id": "10-showcase-duck-capacity-2",
 							"name": "2",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1499,7 +1611,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c8901985d54df7a0",
+							"id": "10-showcase-duck-capacity-3",
 							"name": "3",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1510,7 +1622,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a0b4508c80418814",
+							"id": "10-showcase-duck-capacity-4",
 							"name": "4",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1521,7 +1633,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ed232214f61af794",
+							"id": "10-showcase-duck-capacity-5",
 							"name": "5",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1532,7 +1644,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-41735ac65d9aacf",
+							"id": "10-showcase-duck-capacity-6",
 							"name": "6",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1545,13 +1657,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-42026791379cc3e0",
+					"id": "10-showcase-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-c11fdbc73e24040f",
+					"defaultValue": "10-showcase-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-c11fdbc73e24040f",
+							"id": "10-showcase-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1562,7 +1674,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-39ec0d6a97fa42e2",
+							"id": "10-showcase-duck-rarity-1",
 							"name": "Common",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1573,7 +1685,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ddf85242dec77795",
+							"id": "10-showcase-duck-rarity-2",
 							"name": "Rare",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1584,7 +1696,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-4f7cac56fe301e5b",
+							"id": "10-showcase-duck-rarity-3",
 							"name": "Epic",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1595,7 +1707,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-65957802f0630d08",
+							"id": "10-showcase-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Slick suit. Blank stare. And just enough boom to clear a room. Classic IOI charm.",
 							"image": "0_images/00D69CFFE26A0073.png",
@@ -1610,18 +1722,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-f3b01a5749602e4a",
+			"id": "11-dino-duck-settings",
 			"type": "optionGroup",
 			"name": "The Dino Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-2e7194b63ffd7214",
+					"id": "11-dino-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-c5aab9ec2d66f704",
+					"defaultValue": "11-dino-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-69837a58a468c1e8",
+							"id": "11-dino-duck-capacity-0",
 							"name": "0",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1632,7 +1744,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c5aab9ec2d66f704",
+							"id": "11-dino-duck-capacity-1",
 							"name": "1",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1643,7 +1755,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ee2509c78c495fe0",
+							"id": "11-dino-duck-capacity-2",
 							"name": "2",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1654,7 +1766,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-42edc7e85ac7731f",
+							"id": "11-dino-duck-capacity-3",
 							"name": "3",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1665,7 +1777,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8a1146f2741970d8",
+							"id": "11-dino-duck-capacity-4",
 							"name": "4",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1676,7 +1788,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9e722aa1c91a3eda",
+							"id": "11-dino-duck-capacity-5",
 							"name": "5",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1687,7 +1799,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3188512ae741dabb",
+							"id": "11-dino-duck-capacity-6",
 							"name": "6",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
@@ -1700,54 +1812,64 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-de2e526d80c5ad3f",
+					"id": "11-dino-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-802b7680c94b9ed2",
+					"defaultValue": "11-dino-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-802b7680c94b9ed2",
+							"id": "11-dino-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
 							"data": {
-								"contentFolders": ["11_dino_duck_rarity/0"]
+								"contentFolders": [
+									"11_dino_duck_rarity/0"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6e27d49035258b1c",
+							"id": "11-dino-duck-rarity-1",
 							"name": "Common",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
 							"data": {
-								"contentFolders": ["11_dino_duck_rarity/1"]
+								"contentFolders": [
+									"11_dino_duck_rarity/1"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f6f0d12409818745",
+							"id": "11-dino-duck-rarity-2",
 							"name": "Rare",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
 							"data": {
-								"contentFolders": ["11_dino_duck_rarity/2"]
+								"contentFolders": [
+									"11_dino_duck_rarity/2"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f10354a2084addcb",
+							"id": "11-dino-duck-rarity-3",
 							"name": "Epic",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
 							"data": {
-								"contentFolders": ["11_dino_duck_rarity/3"]
+								"contentFolders": [
+									"11_dino_duck_rarity/3"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6c0636034793c434",
+							"id": "11-dino-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Righten up any location with this cute little green duck! But handle with care – if activated, it's sure to give an explosive performance that no one will forget.",
 							"image": "0_images/00C568279DCD0812.png",
 							"data": {
-								"contentFolders": ["11_dino_duck_rarity/4"]
+								"contentFolders": [
+									"11_dino_duck_rarity/4"
+								]
 							}
 						}
 					]
@@ -1755,18 +1877,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-549c04a51fed589",
+			"id": "12-dragon-duck-settings",
 			"type": "optionGroup",
 			"name": "The Dragon Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-ca261b2a3b65d6b8",
+					"id": "12-dragon-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-ddba55225f55d6e9",
+					"defaultValue": "12-dragon-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-e4bc33d846399c4b",
+							"id": "12-dragon-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1777,7 +1899,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ddba55225f55d6e9",
+							"id": "12-dragon-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1788,7 +1910,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5818c66f714ad247",
+							"id": "12-dragon-duck-capacity-2",
 							"name": "2",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1799,7 +1921,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a3908d8e9ee1aa5e",
+							"id": "12-dragon-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1810,7 +1932,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a3ec60ee864d74cb",
+							"id": "12-dragon-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1821,7 +1943,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f38404fb759d79a7",
+							"id": "12-dragon-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1832,7 +1954,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b40272afeb30f2dd",
+							"id": "12-dragon-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1845,13 +1967,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-8577c20d78571fe0",
+					"id": "12-dragon-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-21a7d3ffca6cd85d",
+					"defaultValue": "12-dragon-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-21a7d3ffca6cd85d",
+							"id": "12-dragon-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1862,7 +1984,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1b49dc23ba372dcb",
+							"id": "12-dragon-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1873,7 +1995,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8af2fd306a666b67",
+							"id": "12-dragon-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1884,7 +2006,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-93a2ae9ce04df233",
+							"id": "12-dragon-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1895,7 +2017,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-60d67978463508e7",
+							"id": "12-dragon-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive rubber duck device designed to resemble a dragon. Breathes fire before remotely detonating. Place carefully to tip the scales in your favor. Will attract casual attention if spotted.",
 							"image": "0_images/000446D725147D19.png",
@@ -1910,18 +2032,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-1b5ce1a988d80b2b",
+			"id": "13-neon-duck-settings",
 			"type": "optionGroup",
 			"name": "The Neon Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-c3b7aaecfe5b1022",
+					"id": "13-neon-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-cb8eb255607a4580",
+					"defaultValue": "13-neon-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-4ef2b47fd627e553",
+							"id": "13-neon-duck-capacity-0",
 							"name": "0",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -1932,7 +2054,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cb8eb255607a4580",
+							"id": "13-neon-duck-capacity-1",
 							"name": "1",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -1943,7 +2065,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bd247fcfa417d4fc",
+							"id": "13-neon-duck-capacity-2",
 							"name": "2",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -1954,7 +2076,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b5ea4c730b562923",
+							"id": "13-neon-duck-capacity-3",
 							"name": "3",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -1965,7 +2087,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-331a0a7a15fe80bc",
+							"id": "13-neon-duck-capacity-4",
 							"name": "4",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -1976,7 +2098,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c43ac3020a54422d",
+							"id": "13-neon-duck-capacity-5",
 							"name": "5",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -1987,7 +2109,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b784726ff86bf9b",
+							"id": "13-neon-duck-capacity-6",
 							"name": "6",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
@@ -2000,54 +2122,64 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-e1db187b4d2e8320",
+					"id": "13-neon-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-14a3487358578186",
+					"defaultValue": "13-neon-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-14a3487358578186",
+							"id": "13-neon-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
 							"data": {
-								"contentFolders": ["13_neon_duck_rarity/0"]
+								"contentFolders": [
+									"13_neon_duck_rarity/0"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-47418c24d05bb17c",
+							"id": "13-neon-duck-rarity-1",
 							"name": "Common",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
 							"data": {
-								"contentFolders": ["13_neon_duck_rarity/1"]
+								"contentFolders": [
+									"13_neon_duck_rarity/1"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-542b754d24e86d9",
+							"id": "13-neon-duck-rarity-2",
 							"name": "Rare",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
 							"data": {
-								"contentFolders": ["13_neon_duck_rarity/2"]
+								"contentFolders": [
+									"13_neon_duck_rarity/2"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d6b14d52d71989c7",
+							"id": "13-neon-duck-rarity-3",
 							"name": "Epic",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
 							"data": {
-								"contentFolders": ["13_neon_duck_rarity/3"]
+								"contentFolders": [
+									"13_neon_duck_rarity/3"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-99b8592699f49da4",
+							"id": "13-neon-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Always trending, always deadly. One cute dance, one wrong tap, and boom—you're part of the algorithm now.",
 							"image": "0_images/006C1FCBC94D9E68.png",
 							"data": {
-								"contentFolders": ["13_neon_duck_rarity/4"]
+								"contentFolders": [
+									"13_neon_duck_rarity/4"
+								]
 							}
 						}
 					]
@@ -2055,18 +2187,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-f304290e5bd0ef43",
+			"id": "14-purple-duck-settings",
 			"type": "optionGroup",
 			"name": "The Purple Streak Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-2824eda8b65cd53c",
+					"id": "14-purple-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-c330aa79db7064e4",
+					"defaultValue": "14-purple-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-e07d361dbb32905",
+							"id": "14-purple-duck-capacity-0",
 							"name": "0",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2077,7 +2209,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c330aa79db7064e4",
+							"id": "14-purple-duck-capacity-1",
 							"name": "1",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2088,7 +2220,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8f586d305821e5cf",
+							"id": "14-purple-duck-capacity-2",
 							"name": "2",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2099,7 +2231,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5cde6c7b4c8ab22b",
+							"id": "14-purple-duck-capacity-3",
 							"name": "3",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2110,7 +2242,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9251b23b93ee539",
+							"id": "14-purple-duck-capacity-4",
 							"name": "4",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2121,7 +2253,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3f72013859c53373",
+							"id": "14-purple-duck-capacity-5",
 							"name": "5",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2132,7 +2264,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-804d3399ff71f21c",
+							"id": "14-purple-duck-capacity-6",
 							"name": "6",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2145,13 +2277,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-e55ff2d5b02b7f9f",
+					"id": "14-purple-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-27de144982f9261d",
+					"defaultValue": "14-purple-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-27de144982f9261d",
+							"id": "14-purple-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2162,7 +2294,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c6313f75b95d428d",
+							"id": "14-purple-duck-rarity-1",
 							"name": "Common",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2173,7 +2305,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-95f4908dd6b55d9c",
+							"id": "14-purple-duck-rarity-2",
 							"name": "Rare",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2184,7 +2316,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-525fd9d5ceb82a10",
+							"id": "14-purple-duck-rarity-3",
 							"name": "Epic",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2195,7 +2327,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-db1c05c24c54be59",
+							"id": "14-purple-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Everyone's favorite remote rubber explosive device is back! Now in purple. This is a sure fire hit to gain the attention of any target. But place with caution: this cute little thing is deadly.",
 							"image": "0_images/008018587E014C1B.png",
@@ -2210,18 +2342,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-82bbca7b319434ac",
+			"id": "15-pomada-duck-settings",
 			"type": "optionGroup",
 			"name": "The Muay Thai Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-1e37789221e01e0c",
+					"id": "15-pomada-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-bf92dc2242346fec",
+					"defaultValue": "15-pomada-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-be9ca71b82e342a5",
+							"id": "15-pomada-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2232,7 +2364,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bf92dc2242346fec",
+							"id": "15-pomada-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2243,7 +2375,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-22f7e4c76f4c5ccc",
+							"id": "15-pomada-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2254,7 +2386,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-21c10fcbd62fdff",
+							"id": "15-pomada-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2265,7 +2397,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b45c78014850e8d5",
+							"id": "15-pomada-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2276,7 +2408,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bc1feda3c6db965",
+							"id": "15-pomada-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2287,7 +2419,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cc3162d99c0b0188",
+							"id": "15-pomada-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2300,13 +2432,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-4c7f5ac7dcc71127",
+					"id": "15-pomada-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-dd74318e73a68c4a",
+					"defaultValue": "15-pomada-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-dd74318e73a68c4a",
+							"id": "15-pomada-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2317,7 +2449,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3115849ecdaee7ea",
+							"id": "15-pomada-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2328,7 +2460,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-99d8e0ad46d57a28",
+							"id": "15-pomada-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2339,7 +2471,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-db21e76097a321ed",
+							"id": "15-pomada-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2350,7 +2482,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-de5ad72d47fdc101",
+							"id": "15-pomada-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck dressed for a close-quarters fight. When this proximity-activated device detects motion nearby, it detonates a concussive explosive..",
 							"image": "0_images/004829BF0C279AB3.png",
@@ -2365,18 +2497,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-7224092a226d30d8",
+			"id": "16-banger-duck-settings",
 			"type": "optionGroup",
 			"name": "The Banger Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-4c3bb48fe05f709",
+					"id": "16-banger-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-c57e49c67e48e80e",
+					"defaultValue": "16-banger-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-6ad27d27fa90b28c",
+							"id": "16-banger-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2387,7 +2519,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c57e49c67e48e80e",
+							"id": "16-banger-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2398,7 +2530,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-430260db8a2f4435",
+							"id": "16-banger-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2409,7 +2541,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f11005014e211d76",
+							"id": "16-banger-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2420,7 +2552,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-66ebb0898f15be1c",
+							"id": "16-banger-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2431,7 +2563,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a5735b6c00ae513e",
+							"id": "16-banger-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2442,7 +2574,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d263038268d7215a",
+							"id": "16-banger-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2455,13 +2587,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-b7b6a1455fcf26cb",
+					"id": "16-banger-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-c5f2e36f2a04d33a",
+					"defaultValue": "16-banger-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-c5f2e36f2a04d33a",
+							"id": "16-banger-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2472,7 +2604,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a4ab65eb7af8355c",
+							"id": "16-banger-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2483,7 +2615,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-908cc6b6f2a9d8d6",
+							"id": "16-banger-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2494,7 +2626,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-95e74d334ef10d2",
+							"id": "16-banger-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2505,7 +2637,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a17e9a317a630a3a",
+							"id": "16-banger-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck ready to light up the club. A proximity-activated explosive. When dropped, it plays an irresistibly catchy tune that will draw anyone's attention.",
 							"image": "0_images/00D8D77ABFB4BCCD.png",
@@ -2520,18 +2652,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-5f2b66fcaedecfb8",
+			"id": "17-vuvuzela-duck-settings",
 			"type": "optionGroup",
 			"name": "The Vuvuzela Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-fecbb05c4b133655",
+					"id": "17-vuvuzela-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-c0cd1c6ea0c6813e",
+					"defaultValue": "17-vuvuzela-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-1fbbeda8b3632390",
+							"id": "17-vuvuzela-duck-capacity-0",
 							"name": "0",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2542,7 +2674,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c0cd1c6ea0c6813e",
+							"id": "17-vuvuzela-duck-capacity-1",
 							"name": "1",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2553,7 +2685,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-fb306142e59f2b2f",
+							"id": "17-vuvuzela-duck-capacity-2",
 							"name": "2",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2564,7 +2696,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1f73d0fd1630eae0",
+							"id": "17-vuvuzela-duck-capacity-3",
 							"name": "3",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2575,7 +2707,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-53874d43ece6926",
+							"id": "17-vuvuzela-duck-capacity-4",
 							"name": "4",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2586,7 +2718,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d47770ee7b05c064",
+							"id": "17-vuvuzela-duck-capacity-5",
 							"name": "5",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2597,7 +2729,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-dd740e17285ecf80",
+							"id": "17-vuvuzela-duck-capacity-6",
 							"name": "6",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2610,13 +2742,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-561773eeddec15a7",
+					"id": "17-vuvuzela-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-ff20d890a6a3a11c",
+					"defaultValue": "17-vuvuzela-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-ff20d890a6a3a11c",
+							"id": "17-vuvuzela-duck-rarity-0",
 							"name": "No rarity",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2627,7 +2759,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-e6c495974afaf79e",
+							"id": "17-vuvuzela-duck-rarity-1",
 							"name": "Common",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2638,7 +2770,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-824171ed3caa6778",
+							"id": "17-vuvuzela-duck-rarity-2",
 							"name": "Rare",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2649,7 +2781,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-531f55057a632603",
+							"id": "17-vuvuzela-duck-rarity-3",
 							"name": "Epic",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2660,7 +2792,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-57aa9853d0c0237a",
+							"id": "17-vuvuzela-duck-rarity-4",
 							"name": "Legendary",
 							"description": "When the remote is squeezed, it emits a famously loud buzzing noise. Press said remote to detonate the duck and cause an EVEN LOUDER noise.",
 							"image": "0_images/00AF50C317E33ACF.png",
@@ -2675,18 +2807,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-8833055178878d5e",
+			"id": "18-bowtie-duck-settings",
 			"type": "optionGroup",
 			"name": "The Bowtie Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-e5f6e3e1c26624e3",
+					"id": "18-bowtie-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-71fba3d8b94c6136",
+					"defaultValue": "18-bowtie-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-88ce7382badbbc9c",
+							"id": "18-bowtie-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2697,7 +2829,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-71fba3d8b94c6136",
+							"id": "18-bowtie-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2708,7 +2840,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-fb6145922fabad89",
+							"id": "18-bowtie-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2719,7 +2851,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-392fbab1adce5752",
+							"id": "18-bowtie-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2730,7 +2862,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f9a0a3ec86f55968",
+							"id": "18-bowtie-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2741,7 +2873,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f4a9ea822eef48c6",
+							"id": "18-bowtie-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2752,7 +2884,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ff7f86373565b7",
+							"id": "18-bowtie-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2765,13 +2897,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-38947ef624e86215",
+					"id": "18-bowtie-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-84c96fcea8c0c1ff",
+					"defaultValue": "18-bowtie-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-84c96fcea8c0c1ff",
+							"id": "18-bowtie-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2782,7 +2914,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cee77582cd5dc60",
+							"id": "18-bowtie-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2793,7 +2925,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ddba3dd64a951b92",
+							"id": "18-bowtie-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2804,7 +2936,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-4c076274d3f3f781",
+							"id": "18-bowtie-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2815,7 +2947,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-baf54c5c2731ce38",
+							"id": "18-bowtie-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck with a charming disposition. When an enthralled target picks it up, they'll become easily traceable in any crowd.",
 							"image": "0_images/007DFCB6D625DCDC.png",
@@ -2830,18 +2962,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-b89d673d6b39b038",
+			"id": "19-geforce-duck-settings",
 			"type": "optionGroup",
 			"name": "The High Performance Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-c6947ab3effb5321",
+					"id": "19-geforce-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-eac88098b223bf49",
+					"defaultValue": "19-geforce-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-6b3523d4bf7c99d",
+							"id": "19-geforce-duck-capacity-0",
 							"name": "0",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2852,7 +2984,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-eac88098b223bf49",
+							"id": "19-geforce-duck-capacity-1",
 							"name": "1",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2863,7 +2995,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-46c62695bb5f9d6",
+							"id": "19-geforce-duck-capacity-2",
 							"name": "2",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2874,7 +3006,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7390e700256208d4",
+							"id": "19-geforce-duck-capacity-3",
 							"name": "3",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2885,7 +3017,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2e7c95dee8a31fd4",
+							"id": "19-geforce-duck-capacity-4",
 							"name": "4",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2896,7 +3028,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5a18aa87d9b084ec",
+							"id": "19-geforce-duck-capacity-5",
 							"name": "5",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2907,7 +3039,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-80994a53d1f16d4",
+							"id": "19-geforce-duck-capacity-6",
 							"name": "6",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2920,13 +3052,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-a0a01550e39638cd",
+					"id": "19-geforce-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-eeeb30f1bf158e17",
+					"defaultValue": "19-geforce-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-eeeb30f1bf158e17",
+							"id": "19-geforce-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2937,7 +3069,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-6e0a5f29d3bccdb9",
+							"id": "19-geforce-duck-rarity-1",
 							"name": "Common",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2948,7 +3080,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7a49002b72d15467",
+							"id": "19-geforce-duck-rarity-2",
 							"name": "Rare",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2959,7 +3091,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c8bdb7ce6b38ad58",
+							"id": "19-geforce-duck-rarity-3",
 							"name": "Epic",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2970,7 +3102,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-37020bb470b04f2",
+							"id": "19-geforce-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A remote-activated explosive device designed to optimize your combat experience. Painted with a fetching go-faster stripe – and just look at those reflections!",
 							"image": "0_images/007A648FD9BC68DA.png",
@@ -2985,18 +3117,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-fa26ac7975fcfda7",
+			"id": "20-sambuca-duck-settings",
 			"type": "optionGroup",
 			"name": "The See-No-Evil Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-6012db9faedd729f",
+					"id": "20-sambuca-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-533c024f97c925d5",
+					"defaultValue": "20-sambuca-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-4d561537e609090c",
+							"id": "20-sambuca-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3007,7 +3139,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-533c024f97c925d5",
+							"id": "20-sambuca-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3018,7 +3150,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-32dabb016ec91d9d",
+							"id": "20-sambuca-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3029,7 +3161,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f1ec6bff82148e08",
+							"id": "20-sambuca-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3040,7 +3172,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-974d45595ebe5681",
+							"id": "20-sambuca-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3051,7 +3183,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a60d0ae39d6b3c53",
+							"id": "20-sambuca-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3062,7 +3194,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2d188a0ce489e501",
+							"id": "20-sambuca-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3075,13 +3207,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-c0e2354b936caad0",
+					"id": "20-sambuca-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-1974a498d7a9c3f5",
+					"defaultValue": "20-sambuca-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-1974a498d7a9c3f5",
+							"id": "20-sambuca-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3092,7 +3224,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bdf6c26b6f276475",
+							"id": "20-sambuca-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3103,7 +3235,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1bfa50b2529d86e8",
+							"id": "20-sambuca-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3114,7 +3246,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8112fa20010ef979",
+							"id": "20-sambuca-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3125,7 +3257,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-4d74c4491cc8da8e",
+							"id": "20-sambuca-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck with an eyepatch. When this proximity-activated device detects motion nearby, it emits a flash of light that briefly blinds enemies.",
 							"image": "0_images/00F4BCF1C3336C29.png",
@@ -3140,18 +3272,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-1ef1262db123223e",
+			"id": "21-greentini-duck-settings",
 			"type": "optionGroup",
 			"name": "The Dank Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-9c9809c068485846",
+					"id": "21-greentini-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-3422f41fe4ade50b",
+					"defaultValue": "21-greentini-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-7c86d871850638e5",
+							"id": "21-greentini-duck-capacity-0",
 							"name": "0",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3162,7 +3294,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3422f41fe4ade50b",
+							"id": "21-greentini-duck-capacity-1",
 							"name": "1",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3173,7 +3305,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-46ba44b47802c1e5",
+							"id": "21-greentini-duck-capacity-2",
 							"name": "2",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3184,7 +3316,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-91928623a13515b",
+							"id": "21-greentini-duck-capacity-3",
 							"name": "3",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3195,7 +3327,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-82a020f93d62c7d3",
+							"id": "21-greentini-duck-capacity-4",
 							"name": "4",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3206,7 +3338,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a1473cbedc822bdc",
+							"id": "21-greentini-duck-capacity-5",
 							"name": "5",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3217,7 +3349,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c8fb6e191a216e3e",
+							"id": "21-greentini-duck-capacity-6",
 							"name": "6",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3230,13 +3362,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-a5f5f083b7055236",
+					"id": "21-greentini-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-e2f19112eb6a4504",
+					"defaultValue": "21-greentini-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-e2f19112eb6a4504",
+							"id": "21-greentini-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3247,7 +3379,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-203e3b6af18f2222",
+							"id": "21-greentini-duck-rarity-1",
 							"name": "Common",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3258,7 +3390,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1ed0eb5c4ac176af",
+							"id": "21-greentini-duck-rarity-2",
 							"name": "Rare",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3269,7 +3401,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-76d2fa563b4d0e4a",
+							"id": "21-greentini-duck-rarity-3",
 							"name": "Epic",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3280,7 +3412,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7a5220c5961d1a98",
+							"id": "21-greentini-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A relaxed-looking rubber duck. When this proximity-activated device detects motion nearby, it emits a cloud of sedative gas, putting the target into a deep sleep.",
 							"image": "0_images/00B2B1E0F44D166D.png",
@@ -3295,18 +3427,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-3d4dfdb3835c7966",
+			"id": "22-grog-duck-settings",
 			"type": "optionGroup",
 			"name": "The Rock Royalty Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-62225cfcbaf485f6",
+					"id": "22-grog-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-f6b87a5b0be8fec3",
+					"defaultValue": "22-grog-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-84e4950ace9fa09a",
+							"id": "22-grog-duck-capacity-0",
 							"name": "0",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3317,7 +3449,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f6b87a5b0be8fec3",
+							"id": "22-grog-duck-capacity-1",
 							"name": "1",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3328,7 +3460,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-4d48c505eb19d5f8",
+							"id": "22-grog-duck-capacity-2",
 							"name": "2",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3339,7 +3471,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-99b04717ba7488ea",
+							"id": "22-grog-duck-capacity-3",
 							"name": "3",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3350,7 +3482,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f5e662c9cf880eef",
+							"id": "22-grog-duck-capacity-4",
 							"name": "4",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3361,7 +3493,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d62b6896a8cc3ef",
+							"id": "22-grog-duck-capacity-5",
 							"name": "5",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3372,7 +3504,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-94650c7eebdf2bdd",
+							"id": "22-grog-duck-capacity-6",
 							"name": "6",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
@@ -3385,54 +3517,64 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-d1008c2bfb2698c1",
+					"id": "22-grog-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-f2f3297260a69b6f",
+					"defaultValue": "22-grog-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-f2f3297260a69b6f",
+							"id": "22-grog-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
 							"data": {
-								"contentFolders": ["22_grog_duck_rarity/0"]
+								"contentFolders": [
+									"22_grog_duck_rarity/0"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-14c72de18c499979",
+							"id": "22-grog-duck-rarity-1",
 							"name": "Common",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
 							"data": {
-								"contentFolders": ["22_grog_duck_rarity/1"]
+								"contentFolders": [
+									"22_grog_duck_rarity/1"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-abe2b32cce3e2184",
+							"id": "22-grog-duck-rarity-2",
 							"name": "Rare",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
 							"data": {
-								"contentFolders": ["22_grog_duck_rarity/2"]
+								"contentFolders": [
+									"22_grog_duck_rarity/2"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1f21996da552a39b",
+							"id": "22-grog-duck-rarity-3",
 							"name": "Epic",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
 							"data": {
-								"contentFolders": ["22_grog_duck_rarity/3"]
+								"contentFolders": [
+									"22_grog_duck_rarity/3"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-76780b580c707d2c",
+							"id": "22-grog-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A rubber duck with a regal presence and a pair of flashy sunglasses. When this proximity-activated device detects motion nearby, it detonates an explosive.",
 							"image": "0_images/005E382E3D01C908.png",
 							"data": {
-								"contentFolders": ["22_grog_duck_rarity/4"]
+								"contentFolders": [
+									"22_grog_duck_rarity/4"
+								]
 							}
 						}
 					]
@@ -3440,18 +3582,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-ce9b5d147b2a65eb",
+			"id": "24-mki-duck-settings",
 			"type": "optionGroup",
 			"name": "Remote Explosive Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-ec640f6f11f415db",
+					"id": "24-mki-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-d99a86d1d3bbe0d0",
+					"defaultValue": "24-mki-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-3a739218378fb918",
+							"id": "24-mki-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3462,7 +3604,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d99a86d1d3bbe0d0",
+							"id": "24-mki-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3473,7 +3615,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-227f4a081c25da57",
+							"id": "24-mki-duck-capacity-2",
 							"name": "2",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3484,7 +3626,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-59e17f844d793510",
+							"id": "24-mki-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3495,7 +3637,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b00cf211399cb4cb",
+							"id": "24-mki-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3506,7 +3648,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-fbe5f4edd75d3ee6",
+							"id": "24-mki-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3517,7 +3659,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-20968111553f4030",
+							"id": "24-mki-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
@@ -3530,54 +3672,64 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-af00b48c5851921d",
+					"id": "24-mki-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-dedfba1be2e2d083",
+					"defaultValue": "24-mki-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-dedfba1be2e2d083",
+							"id": "24-mki-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
 							"data": {
-								"contentFolders": ["24_mki_duck_rarity/0"]
+								"contentFolders": [
+									"24_mki_duck_rarity/0"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-af6765433588f4ed",
+							"id": "24-mki-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
 							"data": {
-								"contentFolders": ["24_mki_duck_rarity/1"]
+								"contentFolders": [
+									"24_mki_duck_rarity/1"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8fc526c8e0883bfc",
+							"id": "24-mki-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
 							"data": {
-								"contentFolders": ["24_mki_duck_rarity/2"]
+								"contentFolders": [
+									"24_mki_duck_rarity/2"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3fc9f065caeacb0f",
+							"id": "24-mki-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
 							"data": {
-								"contentFolders": ["24_mki_duck_rarity/3"]
+								"contentFolders": [
+									"24_mki_duck_rarity/3"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d992ce2ba38667ea",
+							"id": "24-mki-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/007D236E26246793.png",
 							"data": {
-								"contentFolders": ["24_mki_duck_rarity/4"]
+								"contentFolders": [
+									"24_mki_duck_rarity/4"
+								]
 							}
 						}
 					]
@@ -3585,18 +3737,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-8b0d0ef616ff28c5",
+			"id": "7-mkii-duck-settings",
 			"type": "optionGroup",
 			"name": "Remote Explosive Rubber Duck Mk II",
 			"options": [
 				{
-					"id": "change-this-to-something-else-e393f28f61ea7540",
+					"id": "7-mkii-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-107d56a1ccaa2b5",
+					"defaultValue": "7-mkii-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-a7055844ea689a3b",
+							"id": "7-mkii-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3607,7 +3759,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-107d56a1ccaa2b5",
+							"id": "7-mkii-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3618,7 +3770,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-866aad9e5f3cfc04",
+							"id": "7-mkii-duck-capacity-2",
 							"name": "2",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3629,7 +3781,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bd8f73dc7f45b60e",
+							"id": "7-mkii-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3640,7 +3792,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-ea79d0a89cf2ee89",
+							"id": "7-mkii-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3651,7 +3803,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-431023ef32e68226",
+							"id": "7-mkii-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3662,7 +3814,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-677ad0b897c69e14",
+							"id": "7-mkii-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
@@ -3675,54 +3827,64 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-88de89ea15a6f95",
+					"id": "7-mkii-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-ed23afcf7c37848f",
+					"defaultValue": "7-mkii-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-ed23afcf7c37848f",
+							"id": "7-mkii-duck-rarity-0",
 							"name": "No rarity",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
 							"data": {
-								"contentFolders": ["7_mkii_duck_rarity/0"]
+								"contentFolders": [
+									"7_mkii_duck_rarity/0"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9beaaf7f14138d16",
+							"id": "7-mkii-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
 							"data": {
-								"contentFolders": ["7_mkii_duck_rarity/1"]
+								"contentFolders": [
+									"7_mkii_duck_rarity/1"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-dba2afe7d37db6d9",
+							"id": "7-mkii-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
 							"data": {
-								"contentFolders": ["7_mkii_duck_rarity/2"]
+								"contentFolders": [
+									"7_mkii_duck_rarity/2"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-324c83414fabdf4f",
+							"id": "7-mkii-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
 							"data": {
-								"contentFolders": ["7_mkii_duck_rarity/3"]
+								"contentFolders": [
+									"7_mkii_duck_rarity/3"
+								]
 							}
 						},
 						{
-							"id": "change-this-to-something-else-c20c750a6d6ed1ad",
+							"id": "7-mkii-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted. It also has the signature Mk II look.",
 							"image": "0_images/00A303D60A8F70FF.png",
 							"data": {
-								"contentFolders": ["7_mkii_duck_rarity/4"]
+								"contentFolders": [
+									"7_mkii_duck_rarity/4"
+								]
 							}
 						}
 					]
@@ -3730,18 +3892,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-b063386c22bd56c7",
+			"id": "23-shamrock-duck-settings",
 			"type": "optionGroup",
 			"name": "The Hijacker Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-cea716cc2f3dd922",
+					"id": "23-shamrock-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-843be41efea08971",
+					"defaultValue": "23-shamrock-duck-capacity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-8d63501cdc533c33",
+							"id": "23-shamrock-duck-capacity-0",
 							"name": "0",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3752,7 +3914,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-843be41efea08971",
+							"id": "23-shamrock-duck-capacity-1",
 							"name": "1",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3763,7 +3925,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5d493edcc9d4aec8",
+							"id": "23-shamrock-duck-capacity-2",
 							"name": "2",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3774,7 +3936,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-23684d7028752364",
+							"id": "23-shamrock-duck-capacity-3",
 							"name": "3",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3785,7 +3947,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-be638ad8acd3dcc9",
+							"id": "23-shamrock-duck-capacity-4",
 							"name": "4",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3796,7 +3958,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cc659a86663af6ff",
+							"id": "23-shamrock-duck-capacity-5",
 							"name": "5",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3807,7 +3969,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7abff705c2e6d78b",
+							"id": "23-shamrock-duck-capacity-6",
 							"name": "6",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3820,13 +3982,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-10d08c006c00c239",
+					"id": "23-shamrock-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-82b4ec8acbca1edc",
+					"defaultValue": "23-shamrock-duck-rarity-0",
 					"options": [
 						{
-							"id": "change-this-to-something-else-82b4ec8acbca1edc",
+							"id": "23-shamrock-duck-rarity-0",
 							"name": "No rarity",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3837,7 +3999,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bd5c1dc556ea03b",
+							"id": "23-shamrock-duck-rarity-1",
 							"name": "Common",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3848,7 +4010,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7cc95cd55ca483a0",
+							"id": "23-shamrock-duck-rarity-2",
 							"name": "Rare",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3859,7 +4021,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-da0a72bda6488099",
+							"id": "23-shamrock-duck-rarity-3",
 							"name": "Epic",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3870,7 +4032,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a5e7299b5f7fa8a2",
+							"id": "23-shamrock-duck-rarity-4",
 							"name": "Legendary",
 							"description": "Contrary to popular belief, size doesn't always matter. Though this duck may be small enough to avoid perception, when remotely activated, it emits a powerful EMP charge.",
 							"image": "0_images/008C123AD5C37F2C.png",
@@ -3885,18 +4047,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-cfc6b72d8877d8e2",
+			"id": "0-default-ducks-1-pale-duck",
 			"type": "optionGroup",
 			"name": "The Pale Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-1582e6e5561f3a84",
+					"id": "0-default-ducks-1-pale-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-9f2fbad3a1c0308b",
+					"defaultValue": "0-default-ducks-1-pale-duck-capacity-2",
 					"options": [
 						{
-							"id": "change-this-to-something-else-1a4f0a02990edbf3",
+							"id": "0-default-ducks-1-pale-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3907,7 +4069,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-a8525e605d00e529",
+							"id": "0-default-ducks-1-pale-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3918,7 +4080,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9f2fbad3a1c0308b",
+							"id": "0-default-ducks-1-pale-duck-capacity-2",
 							"name": "2 (default)",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3929,7 +4091,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-258d0e4717afab63",
+							"id": "0-default-ducks-1-pale-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3940,7 +4102,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-214cf040ebf904b",
+							"id": "0-default-ducks-1-pale-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3951,7 +4113,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-78e99e171d48db0f",
+							"id": "0-default-ducks-1-pale-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3962,7 +4124,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-87b2eeb29bbef3b0",
+							"id": "0-default-ducks-1-pale-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3975,13 +4137,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-4e043c683014ee8b",
+					"id": "0-default-ducks-1-pale-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-e84ed4c1a4fef0c4",
+					"defaultValue": "0-default-ducks-1-pale-duck-rarity-2",
 					"options": [
 						{
-							"id": "change-this-to-something-else-84236acdc89da396",
+							"id": "0-default-ducks-1-pale-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -3992,7 +4154,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-e84ed4c1a4fef0c4",
+							"id": "0-default-ducks-1-pale-duck-rarity-2",
 							"name": "Rare (default)",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4003,7 +4165,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3c70b3b0945ddcce",
+							"id": "0-default-ducks-1-pale-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4014,7 +4176,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b2fb3f8f1b14fb7d",
+							"id": "0-default-ducks-1-pale-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive device disguised as a \"Pale Duck\" brand rubber duck. Detonated remotely.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4029,18 +4191,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-1f8414efe09ffe0f",
+			"id": "0-default-ducks-2-devil-duck",
 			"type": "optionGroup",
 			"name": "Remote Explosive Devil Rubber Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-42ae6dbf94b17e6e",
+					"id": "0-default-ducks-2-devil-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-1ddc0d6c96bff362",
+					"defaultValue": "0-default-ducks-2-devil-duck-capacity-1",
 					"options": [
 						{
-							"id": "change-this-to-something-else-35ee7bb6bf68d57",
+							"id": "0-default-ducks-2-devil-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4051,7 +4213,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1ddc0d6c96bff362",
+							"id": "0-default-ducks-2-devil-duck-capacity-1",
 							"name": "1 (default)",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4062,7 +4224,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-bf208a8eb9923a2f",
+							"id": "0-default-ducks-2-devil-duck-capacity-2",
 							"name": "2",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4073,7 +4235,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-e2369c4ecc6b6697",
+							"id": "0-default-ducks-2-devil-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4084,7 +4246,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3573747c95aedd66",
+							"id": "0-default-ducks-2-devil-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4095,7 +4257,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-7426538b5e692749",
+							"id": "0-default-ducks-2-devil-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4106,7 +4268,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-2862c9600dac5b1f",
+							"id": "0-default-ducks-2-devil-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4119,13 +4281,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-e4b729cb162ce079",
+					"id": "0-default-ducks-2-devil-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-5d7b491f1d8bd6c2",
+					"defaultValue": "0-default-ducks-2-devil-duck-rarity-4",
 					"options": [
 						{
-							"id": "change-this-to-something-else-7a25de16ac782f1d",
+							"id": "0-default-ducks-2-devil-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4136,7 +4298,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-89dee9d5653bc532",
+							"id": "0-default-ducks-2-devil-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4147,7 +4309,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d4d692c2a11ce45d",
+							"id": "0-default-ducks-2-devil-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4158,7 +4320,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5d7b491f1d8bd6c2",
+							"id": "0-default-ducks-2-devil-duck-rarity-4",
 							"name": "Legendary (default)",
 							"description": "A medium explosive device designed to resemble a devil rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00B973321FB91785.png",
@@ -4173,18 +4335,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-f75e7f118777aab4",
+			"id": "0-default-ducks-3-concussion-collectors-duck",
 			"type": "optionGroup",
 			"name": "Remote Concussion Collectors Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-6fa4bca479ac92ff",
+					"id": "0-default-ducks-3-concussion-collectors-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-f83bf3bce09ebee9",
+					"defaultValue": "0-default-ducks-3-concussion-collectors-duck-capacity-1",
 					"options": [
 						{
-							"id": "change-this-to-something-else-d09cbb76da84e198",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-0",
 							"name": "0",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4195,7 +4357,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f83bf3bce09ebee9",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-1",
 							"name": "1 (default)",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4206,7 +4368,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f4e0ca8271095ca9",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-2",
 							"name": "2",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4217,7 +4379,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d13ed2956eacc1a",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-3",
 							"name": "3",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4228,7 +4390,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-e4bc36f386daadc7",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-4",
 							"name": "4",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4239,7 +4401,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9329797ed03b576a",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-5",
 							"name": "5",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4250,7 +4412,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-fd6497d1e79e7a30",
+							"id": "0-default-ducks-3-concussion-collectors-duck-capacity-6",
 							"name": "6",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4263,13 +4425,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-e133620c4102f937",
+					"id": "0-default-ducks-3-concussion-collectors-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-5b87bb6103dd7fea",
+					"defaultValue": "0-default-ducks-3-concussion-collectors-duck-rarity-3",
 					"options": [
 						{
-							"id": "change-this-to-something-else-53afaf0647ee2c3b",
+							"id": "0-default-ducks-3-concussion-collectors-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4280,7 +4442,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-141a0d05cf896976",
+							"id": "0-default-ducks-3-concussion-collectors-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4291,7 +4453,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-5b87bb6103dd7fea",
+							"id": "0-default-ducks-3-concussion-collectors-duck-rarity-3",
 							"name": "Epic (default)",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4302,7 +4464,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-fd3487dd46c6bc75",
+							"id": "0-default-ducks-3-concussion-collectors-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00CF79E6C4DF82A4.png",
@@ -4317,18 +4479,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-d48190bc7d291b0",
+			"id": "0-default-ducks-4-concussion-duck",
 			"type": "optionGroup",
 			"name": "Remote Concussion Rubber Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-ef2bb8fa019c7584",
+					"id": "0-default-ducks-4-concussion-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-baef5a5ad9b118f",
+					"defaultValue": "0-default-ducks-4-concussion-duck-capacity-1",
 					"options": [
 						{
-							"id": "change-this-to-something-else-dc122ec47c5d257",
+							"id": "0-default-ducks-4-concussion-duck-capacity-0",
 							"name": "0",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4339,7 +4501,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-baef5a5ad9b118f",
+							"id": "0-default-ducks-4-concussion-duck-capacity-1",
 							"name": "1 (default)",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4350,7 +4512,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-afce43a43022256a",
+							"id": "0-default-ducks-4-concussion-duck-capacity-2",
 							"name": "2",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4361,7 +4523,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-dfb38b9bb811b78c",
+							"id": "0-default-ducks-4-concussion-duck-capacity-3",
 							"name": "3",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4372,7 +4534,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b9e5dbcaa0c968c0",
+							"id": "0-default-ducks-4-concussion-duck-capacity-4",
 							"name": "4",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4383,7 +4545,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-b13e7912c6b17570",
+							"id": "0-default-ducks-4-concussion-duck-capacity-5",
 							"name": "5",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4394,7 +4556,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9e59240e30eb3ec3",
+							"id": "0-default-ducks-4-concussion-duck-capacity-6",
 							"name": "6",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4407,13 +4569,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-322e32388004d60a",
+					"id": "0-default-ducks-4-concussion-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-74dfd2d6b25a6c02",
+					"defaultValue": "0-default-ducks-4-concussion-duck-rarity-3",
 					"options": [
 						{
-							"id": "change-this-to-something-else-e13bbf0e622f41a2",
+							"id": "0-default-ducks-4-concussion-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4424,7 +4586,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-1def874bcd94ad42",
+							"id": "0-default-ducks-4-concussion-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4435,7 +4597,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-74dfd2d6b25a6c02",
+							"id": "0-default-ducks-4-concussion-duck-rarity-3",
 							"name": "Epic (default)",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4446,7 +4608,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-36c83d156ef3c14d",
+							"id": "0-default-ducks-4-concussion-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium concussion device designed to resemble a rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/008A407642E2CB48.png",
@@ -4461,18 +4623,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-ad2dd97eeb703dae",
+			"id": "0-default-ducks-5-proximity-duck",
 			"type": "optionGroup",
 			"name": "Default Proximity Explosive Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-edb9a1c6f8be0560",
+					"id": "0-default-ducks-5-proximity-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-cb6ddbbae7aa5f10",
+					"defaultValue": "0-default-ducks-5-proximity-duck-capacity-3",
 					"options": [
 						{
-							"id": "change-this-to-something-else-9889e62b5094290d",
+							"id": "0-default-ducks-5-proximity-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4483,7 +4645,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-edf76b1c95db5a7a",
+							"id": "0-default-ducks-5-proximity-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4494,7 +4656,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-3b3fbb84930b9a67",
+							"id": "0-default-ducks-5-proximity-duck-capacity-2",
 							"name": "2",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4505,7 +4667,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cb6ddbbae7aa5f10",
+							"id": "0-default-ducks-5-proximity-duck-capacity-3",
 							"name": "3 (default)",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4516,7 +4678,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-915bc7b265ccd76a",
+							"id": "0-default-ducks-5-proximity-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4527,7 +4689,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-d73fe3775b8c23a7",
+							"id": "0-default-ducks-5-proximity-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4538,7 +4700,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-87642181987df194",
+							"id": "0-default-ducks-5-proximity-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4551,13 +4713,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-7db34390cc0c66cc",
+					"id": "0-default-ducks-5-proximity-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-e35373eb0893f661",
+					"defaultValue": "0-default-ducks-5-proximity-duck-rarity-1",
 					"options": [
 						{
-							"id": "change-this-to-something-else-e35373eb0893f661",
+							"id": "0-default-ducks-5-proximity-duck-rarity-1",
 							"name": "Common (default)",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4568,7 +4730,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-eec5ed78510148af",
+							"id": "0-default-ducks-5-proximity-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4579,7 +4741,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cbbd2266e75a6790",
+							"id": "0-default-ducks-5-proximity-duck-rarity-3",
 							"name": "Epic",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4590,7 +4752,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-8362dce2f20a7099",
+							"id": "0-default-ducks-5-proximity-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive device designed to resemble a rubber duck. Detonated by proximity. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/00C76D66FC8ED027.png",
@@ -4605,18 +4767,18 @@
 			]
 		},
 		{
-			"id": "change-this-to-something-else-136b5aae3491a59",
+			"id": "0-default-ducks-6-classic-duck",
 			"type": "optionGroup",
 			"name": "Remote Explosive Classic Rubber Duck",
 			"options": [
 				{
-					"id": "change-this-to-something-else-b5269db0ff0b9649",
+					"id": "0-default-ducks-6-classic-duck-capacity",
 					"type": "selection",
 					"name": "Gear Capacity",
-					"defaultValue": "change-this-to-something-else-664652b8d0443520",
+					"defaultValue": "0-default-ducks-6-classic-duck-capacity-2",
 					"options": [
 						{
-							"id": "change-this-to-something-else-8fdc54854122522e",
+							"id": "0-default-ducks-6-classic-duck-capacity-0",
 							"name": "0",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4627,7 +4789,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-34d01b374eb5789",
+							"id": "0-default-ducks-6-classic-duck-capacity-1",
 							"name": "1",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4638,7 +4800,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-664652b8d0443520",
+							"id": "0-default-ducks-6-classic-duck-capacity-2",
 							"name": "2 (default)",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4649,7 +4811,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-732da5e223ae7c3d",
+							"id": "0-default-ducks-6-classic-duck-capacity-3",
 							"name": "3",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4660,7 +4822,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-60ce5033c2179e37",
+							"id": "0-default-ducks-6-classic-duck-capacity-4",
 							"name": "4",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4671,7 +4833,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-251cd0fa2bef8d7e",
+							"id": "0-default-ducks-6-classic-duck-capacity-5",
 							"name": "5",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4682,7 +4844,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-cb2aba1259f107b",
+							"id": "0-default-ducks-6-classic-duck-capacity-6",
 							"name": "6",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4695,13 +4857,13 @@
 					]
 				},
 				{
-					"id": "change-this-to-something-else-7edf0ac562893df4",
+					"id": "0-default-ducks-6-classic-duck-rarity",
 					"type": "selection",
 					"name": "Rarity",
-					"defaultValue": "change-this-to-something-else-9aa2ebfad3f60d39",
+					"defaultValue": "0-default-ducks-6-classic-duck-rarity-3",
 					"options": [
 						{
-							"id": "change-this-to-something-else-f8bb44e63e23e805",
+							"id": "0-default-ducks-6-classic-duck-rarity-1",
 							"name": "Common",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4712,7 +4874,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-f1aabc3e6c0e89bf",
+							"id": "0-default-ducks-6-classic-duck-rarity-2",
 							"name": "Rare",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4723,7 +4885,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-9aa2ebfad3f60d39",
+							"id": "0-default-ducks-6-classic-duck-rarity-3",
 							"name": "Epic (default)",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
@@ -4734,7 +4896,7 @@
 							}
 						},
 						{
-							"id": "change-this-to-something-else-391417b5ffbb3df2",
+							"id": "0-default-ducks-6-classic-duck-rarity-4",
 							"name": "Legendary",
 							"description": "A medium explosive device designed to resemble a classic rubber duck. Detonated remotely. Exercise caution when placing. Will attract casual attention if spotted.",
 							"image": "0_images/003F68C6F8F9AAFC.png",
